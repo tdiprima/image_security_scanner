@@ -1,0 +1,14 @@
+[package]
+name = "image-scanner-lsb"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+# Must match the #[pymodule] name and the last part of tool.maturin.module-name.
+name = "_lsb"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = "=0.30.1"
+statrs = { version = "=0.19.1", default-features = false }
